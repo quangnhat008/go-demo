@@ -1,0 +1,8 @@
+1. Error Templete 
+c.JSON(http.StatusBadRequest, gin.H{
+    "success": false,
+    "error": gin.H{
+        "code": "INVALID_REQUEST",
+        "message": "Invalid input data",
+    },
+})

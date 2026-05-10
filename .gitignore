@@ -1,0 +1,11 @@
+# OSX
+.DS_Store
+
+sql/
+logs/*
+!logs/.gitkeep
+tmp/
+scripts/citizenSQL.sql
+.env
+note.txt
+AccountInfo.txt
